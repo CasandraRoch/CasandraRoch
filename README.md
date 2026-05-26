@@ -15,37 +15,54 @@ I enjoy combining AI with automation and modern web technologies to create scala
 
 ---
 
-## 🧠 Technologies & Tools
+## 🛠️ Technologies & Tools
 
 ### Programming Languages
-- Python
-- JavaScript
-- SQL
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,javascript,mysql" />
+</p>
+
+---
 
 ### Artificial Intelligence & Data Science
-- NumPy
-- Pandas
-- Scikit-learn
-- TensorFlow
-- OpenCV
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+</p>
+
+---
 
 ### Automation & Workflow Tools
-- n8n
-- zapier
-- make
-- calude code
-- antigravity
-- API integrations
-- Workflow automation
+
+<p align="left">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Zapier-FF4F00?style=for-the-badge&logo=zapier&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Make-6D00CC?style=for-the-badge&logo=integromat&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Claude_Code-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/API_Integrations-009688?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Workflow_Automation-4CAF50?style=for-the-badge"/>
+</p>
+
+---
 
 ### Web & Development
-- Git & GitHub
-- Netlify
-- Responsive Web Design
-- Basic Backend Concepts
-- Supabase (basic integration)
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,netlify,supabase,html,css" />
+</p>
+
+---
 
 ### Currently Learning
+
 - Deep Learning
 - AI integrations in web applications
 - Scalable architectures
@@ -56,14 +73,14 @@ I enjoy combining AI with automation and modern web technologies to create scala
 
 ## 📂 What You Will Find in My Repositories
 
-- Machine Learning practices
-- Computer Vision experiments
-- AI academic projects
-- Automation workflows with n8n
-- Data analysis notebooks
-- Small web development projects
-- Personal learning experiments
-- CNN
+- 🤖 Machine Learning practices
+- 👁️ Computer Vision experiments
+- 🧠 AI academic projects
+- ⚙️ Automation workflows with n8n
+- 📊 Data analysis notebooks
+- 🌐 Small web development projects
+- 🧪 Personal learning experiments
+- 🖼️ CNN implementations
 
 ---
 
@@ -78,7 +95,11 @@ I enjoy combining AI with automation and modern web technologies to create scala
 
 ## 📫 Contact
 
-- LinkedIn: www.linkedin.com/in/edna-casandra-rodriguez-chavez
+<p align="left">
+  <a href="https://www.linkedin.com/in/edna-casandra-rodriguez-chavez">
+    <img src="https://img.shields.io/badge/LinkedIn-Edna_Casandra_Rodriguez_Chavez-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
 ---
 
