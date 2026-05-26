@@ -81,7 +81,8 @@ I enjoy combining AI with automation and modern web technologies to create scala
 - 🌐 Small web development projects
 - 🧪 Personal learning experiments
 - 🖼️ CNN implementations
-
+- 🔌 Arduino & Raspberry Pi projects
+- 📡 IoT and hardware integration experiments
 ---
 
 ## 🎯 Goals
