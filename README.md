@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Casandra
 
-🎓 Artificial Intelligence Engineering Student  
+🎓 Artificial Intelligence Engineering 
 💻 Passionate about AI, automation, web technologies, and problem solving  
 🚀 Currently building projects to strengthen my skills in Machine Learning, Computer Vision, and workflow automation
 
